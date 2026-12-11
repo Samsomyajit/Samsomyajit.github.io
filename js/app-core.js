@@ -234,12 +234,12 @@
 
     const kpis = [...publicationPage.querySelectorAll('.kpi-pill')];
     const counts = {
-      Journals: 6,
+      Journals: 7,
       Conferences: 7,
       'Under Review': 1,
       Preprints: 3,
       Patents: 1,
-      Total: 18
+      Total: 19
     };
     kpis.forEach((pill) => {
       const label = pill.querySelector('.kpi-pill-label')?.textContent.trim();

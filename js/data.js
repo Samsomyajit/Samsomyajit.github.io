@@ -10,6 +10,20 @@
 const publications = {
   journals: [
     {
+      id: 16,
+      title: "A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models",
+      authors: "Ji, Y. and Chakraborty, S. (corresponding author)",
+      year: 2026,
+      journal: "Scientific Reports",
+      publishedDate: "2026-12-08",
+      doi: "10.1038/s41598-026-83121-1",
+      url: "https://doi.org/10.1038/s41598-026-83121-1",
+      correspondingAuthor: "Somyajit Chakraborty",
+      researchRole: "Corresponding author and research guide",
+      openAccess: true,
+      thumbnail: "assets/img/spectral-identifiability-liouvillian.webp",
+    },
+    {
       id: 15,
       title: "AI calibrated framework for adaptive maintenance of wind turbines",
       authors: "Yadav, H. K., Chakraborty, S., Gupta, M. N., Sarkar, J. and Sarkar, A.",

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>A spectral identifiability threshold for dissipative rate recovery | Somyajit Chakraborty</title>
+  <meta name="description" content="Scientific Reports (2026) paper on identifying amplitude-damping and dephasing rates from truncated Liouvillian spectra in commuting 3- to 8-qubit Lindblad models.">
+  <link rel="canonical" href="https://samchakraborty.me/publications/spectral-identifiability/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models">
+  <meta property="og:description" content="A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra in commuting 3- to 8-qubit Lindblad models.">
+  <meta property="og:image" content="https://samchakraborty.me/assets/img/spectral-identifiability-liouvillian.webp">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://samchakraborty.me/publications/spectral-identifiability/#article",
+    "url": "https://samchakraborty.me/publications/spectral-identifiability/",
+    "headline": "A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models",
+    "datePublished": "2026-12-08",
+    "identifier": "https://doi.org/10.1038/s41598-026-83121-1",
+    "isAccessibleForFree": true,
+    "author": [
+      {"@type": "Person", "name": "Yujun Ji"},
+      {"@type": "Person", "@id": "https://samchakraborty.me/#person", "name": "Somyajit Chakraborty"}
+    ],
+    "isPartOf": {"@type": "Periodical", "name": "Scientific Reports"},
+    "sameAs": "https://doi.org/10.1038/s41598-026-83121-1",
+    "description": "A study of rate recovery from truncated Liouvillian spectra in commuting n-qubit Lindblad models, for n from 3 to 8."
+  }
+  </script>
+</head>
+<body>
+  <main id="content" class="page-shell">
+    <div class="breadcrumbs"><a href="/">Home</a> / <a href="/publications/">Publications</a> / Liouvillian spectral identifiability</div>
+
+    <section class="project-hero">
+      <div>
+        <span class="status accepted">Published · Scientific Reports · 8 December 2026</span>
+        <h1>A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models</h1>
+        <p class="hero-copy">A study of how much of a truncated Liouvillian spectrum is needed to distinguish dissipative rates in commuting 3- to 8-qubit Lindblad models.</p>
+        <div class="link-row">
+          <a class="button primary" href="https://doi.org/10.1038/s41598-026-83121-1" target="_blank" rel="noopener noreferrer">Read the paper at Nature</a>
+          <a class="button" href="/news/">Latest news</a>
+        </div>
+      </div>
+      <figure class="project-visual">
+        <img src="/assets/img/spectral-identifiability-liouvillian.webp" alt="Six-panel scientific schematic showing the model, Liouvillian spectrum, sorted spectral features, inverse estimators, recovery error and identifiability thresholds" style="width:100%;height:auto;display:block;border-radius:12px;background:#fff" loading="eager">
+        <figcaption style="font-size:.78rem;line-height:1.45;margin-top:.6rem">Overview of the model, spectral features, inverse estimators, recovery errors and mode-count thresholds.</figcaption>
+      </figure>
+    </section>
+
+    <div class="project-layout">
+      <article class="project-content">
+        <section>
+          <h2>Plain-language summary</h2>
+          <p>Open quantum systems lose energy and phase coherence through dissipative processes. This paper asks how many of the slowest, unlabelled modes in a system's Liouvillian spectrum must be retained before amplitude-damping and dephasing rates can be recovered separately. The study uses commuting n-qubit Lindblad models with n ranging from 3 to 8, for which the spectrum can be written in closed form.</p>
+        </section>
+
+        <section>
+          <h2>Main findings</h2>
+          <ul>
+            <li>Population modes contain information about amplitude damping but not dephasing. This creates a lower bound of D = 2<sup>n</sup> retained modes for dephasing-sensitive rate recovery.</li>
+            <li>A least-squares estimator reaches this lower bound for n = 4, 5, 6 and 8, but requires more modes for n = 3 and 7 because different rate-pair orderings require incompatible read-outs.</li>
+            <li>For n = 6, least squares recovers both rates to about 10<sup>−9</sup>, compared with 4.4–6.1 × 10<sup>−4</sup> for four tabular machine-learning learners.</li>
+            <li>The advantage becomes smaller under 1% spectral noise and when a transverse field above approximately 10<sup>−2</sup> breaks the commuting structure.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Scope and limitations</h2>
+          <p>The conclusions are based on noise-free simulator spectra. The paper also tests the effect of spectral noise and a transverse-field perturbation; these reduce the advantage of the idealized recovery setting. The results should therefore be read as an identifiability analysis for the stated model family, rather than a claim of universal rate recovery from arbitrary experimental spectra.</p>
+        </section>
+
+        <section>
+          <h2>Research guidance and corresponding authorship</h2>
+          <p>This work was carried out with first author Yujun Ji. Somyajit Chakraborty served as the corresponding author and research guide for the study.</p>
+        </section>
+
+        <section>
+          <h2>Recommended citation</h2>
+          <div class="citation" id="citation-spectral">Ji, Y., &amp; Chakraborty, S. (2026). A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models. <em>Scientific Reports</em>. https://doi.org/10.1038/s41598-026-83121-1</div>
+          <div class="link-row"><button class="button" type="button" data-copy-citation="#citation-spectral">Copy citation</button></div>
+        </section>
+
+        <section>
+          <h2>BibTeX</h2>
+          <div class="citation">@article{ji2026spectralidentifiability,
+  title={A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models},
+  author={Ji, Yujun and Chakraborty, Somyajit},
+  journal={Scientific Reports},
+  year={2026},
+  doi={10.1038/s41598-026-83121-1},
+  url={https://doi.org/10.1038/s41598-026-83121-1}
+}</div>
+        </section>
+      </article>
+
+      <aside class="project-sidebar">
+        <div class="card">
+          <h2>Publication facts</h2>
+          <ul class="fact-list">
+            <li><strong>Authors</strong>Yujun Ji; Somyajit Chakraborty</li>
+            <li><strong>Journal</strong>Scientific Reports</li>
+            <li><strong>Published</strong>8 December 2026</li>
+            <li><strong>Access</strong>Open access</li>
+            <li><strong>Corresponding author</strong>Somyajit Chakraborty</li>
+            <li><strong>Research role</strong>Corresponding author and research guide</li>
+            <li><strong>DOI</strong><a href="https://doi.org/10.1038/s41598-026-83121-1" target="_blank" rel="noopener noreferrer">10.1038/s41598-026-83121-1</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>

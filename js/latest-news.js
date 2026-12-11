@@ -8,6 +8,25 @@
   const newsItems = [
     {
       en: [
+        { text: 'New publication: ' },
+        { text: 'A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models', highlight: true },
+        { text: ' has been published open access in ' },
+        { text: 'Scientific Reports', highlight: true },
+        { text: '. The study with first author Yujun Ji examines how truncated Liouvillian spectra reveal dissipation rates in 3–8-qubit Lindblad models.' }
+      ],
+      zh: [
+        { text: '新论文：' },
+        { text: 'A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models', highlight: true },
+        { text: ' 已在 ' },
+        { text: 'Scientific Reports', highlight: true },
+        { text: ' 开放获取发表。该研究与第一作者 Yujun Ji 合作，探讨如何从截断的 Liouvillian 谱中识别 3–8 量子比特 Lindblad 模型的耗散率。' }
+      ],
+      href: '/publications/spectral-identifiability/',
+      linkLabel: 'Read paper →',
+      linkLabelZh: '阅读论文 →'
+    },
+    {
+      en: [
         { text: 'Accepted at ' },
         { text: 'NeurIPS 2026 XAI4Science Workshop', highlight: true },
         { text: ': ' },

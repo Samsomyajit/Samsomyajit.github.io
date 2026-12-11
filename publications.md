@@ -6,6 +6,9 @@ title: "Publications"
 # Publications
 
 ## 📰 Journals
+- **Ji, Y. and Chakraborty, S., 2026.**  
+  _A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models._ Scientific Reports. Published 8 December 2026. Open access. [doi: 10.1038/s41598-026-83121-1](https://doi.org/10.1038/s41598-026-83121-1). **Corresponding author:** Somyajit Chakraborty.
+
 - **Yadav, H.K., Chakraborty, S., Gupta, M.N., Sarkar, J. and Sarkar, A., 2026.**  
   _AI calibrated framework for adaptive maintenance of wind turbines._ Ocean Engineering, 365, article 127313. [doi: 10.1016/j.oceaneng.2026.127313](https://doi.org/10.1016/j.oceaneng.2026.127313) · [Publication page](/publications/ai-wind-turbine-maintenance/).
 
