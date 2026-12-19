@@ -10,6 +10,16 @@
 const publications = {
   journals: [
     {
+      id: 17,
+      title: 'Physics-aware surrogate modeling of regime-dependent cavitation dynamics over a Clark-Y hydrofoil',
+      authors: 'Singh, Srijna, Chakraborty, Somyajit, and Chen, Xizhong.',
+      year: 2026,
+      journal: 'Physics of Fluids',
+      volume: '38',
+      issue: '12',
+      thumbnail: 'assets/img/clark-y-cavitation-regimes.jpg',
+    },
+    {
       id: 16,
       title: "A spectral identifiability threshold for dissipative rate recovery from truncated Liouvillian spectra of commuting 3- to 8-qubit Lindblad models",
       authors: "Ji, Y. and Chakraborty, S. (corresponding author)",
