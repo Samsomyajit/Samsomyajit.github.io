@@ -455,6 +455,20 @@ const personalInfo = {
 // ============================================
 const projects = [
   {
+    id: 10,
+    title: 'Human–AI Mutualism',
+    subtitle: 'Capability, Network Architecture and Collective Resilience',
+    description: 'Research analysis scripts and computed results accompanying the study of human–AI mutualism, examining capability, network architecture, and collective resilience. The repository includes an integrated worked engineering-services case, mathematical verification, and an interactive research website. Results are descriptive or simulation-based unless explicitly stated otherwise.',
+    image: 'https://github.com/Samsomyajit/human-ai-mutualism',
+    tags: ['Human–AI Systems', 'Collective Intelligence', 'Network Architecture', 'Resilience', 'Python'],
+    category: 'AI & Complex Systems',
+    githubUrl: 'https://github.com/Samsomyajit/human-ai-mutualism',
+    projectUrl: 'https://github.com/Samsomyajit/human-ai-mutualism',
+    featured: true,
+    year: 2026,
+    language: 'Python',
+  },
+  {
     id: 1,
     title: 'PIBERT',
     subtitle: 'Physics-Informed Bi-directional Hybrid Spectral Transformer for Multiscale CFD',
